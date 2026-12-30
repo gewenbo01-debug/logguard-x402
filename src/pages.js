@@ -139,7 +139,7 @@ export function renderHomePage() {
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;">
         <a href="#tester" class="btn">Run Live Log Audit</a>
         <a href="#kit" class="btn btn-ghost">Self-Host $19 Kit (${kit.filesCount} Files)</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=logguard-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">Get All 97 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=logguard-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">Get All 106 Kits ($59)</a>
       </div>
     </section>
 
